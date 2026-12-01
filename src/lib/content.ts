@@ -35,6 +35,7 @@ export const blogPostMetadataSchema = v.object({
 		),
 		v.transform((value) => value.split(','))
 	),
+	published: v.optional(v.boolean(), true),
 });
 
 export function getMetadataFromMatter(
@@ -68,7 +69,8 @@ export function getBlogPostsMetadata() {
 
 			return getMetadataFromMatter(id, data);
 		})
-		.sort((a, b) => b.pubDate.valueOf() - a.pubDate.valueOf());
+		.sort((a, b) => b.pubDate.valueOf() - a.pubDate.valueOf())
+		.filter((p) => p.published);
 
 	return posts;
 }

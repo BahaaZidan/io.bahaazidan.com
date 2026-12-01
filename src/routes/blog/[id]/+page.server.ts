@@ -29,6 +29,7 @@ export const load: PageServerLoad = async ({ params }) => {
 	const { content, data } = matter(rawContent);
 
 	const postMetaData = getMetadataFromMatter(params.id, data);
+	if (!postMetaData.published) return error(404);
 
 	const contentHTML = (
 		await unified()
