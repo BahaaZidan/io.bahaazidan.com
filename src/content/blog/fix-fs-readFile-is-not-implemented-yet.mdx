@@ -3,6 +3,7 @@ title: The Docs Are Wrong! Here's How to Implement Presigned URLs using Cloudfla
 description: The Docs Are Wrong! Here's How to Implement Presigned URLs using Cloudflare R2 and Workers.
 pubDate: '2025-12-24'
 tags: Tutorial,Cloudflare,Cloudflare-Worker,S3,Cloudflare-R2
+published: false
 ---
 
 For some reason, [the main docs page](https://developers.cloudflare.com/r2/api/s3/presigned-urls/) about implementing presigned URLs in Cloudflare R2 recommends the usage of `@aws-sdk` which doesn't work inside Cloudflare Workers. Not even with the `nodejs_compat` flag. If you try the following code excerpt from the docs:
