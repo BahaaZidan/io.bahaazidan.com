@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Post } from '$lib/content';
+	import type { Post } from '#lib/content.ts';
 
 	import FormattedDate from './FormattedDate.svelte';
 

@@ -12,7 +12,7 @@ First lets enable the DaisyUI themes we want:
 ```css title="app.css" {4-6, 9-10}
 @import 'tailwindcss';
 
-@plugin "daisyui" {
+@plugin 'daisyui' {
 	themes:
 		business --default,
 		corporate;
@@ -55,14 +55,14 @@ Anywhere in the app you wish to allow your user to change themes:
 <button
 	data-set-theme="corporate"
 	data-act-class="ACTIVECLASS"
-	class="btn btn-ghost btn-circle theme-corporate:hidden"
+	class="theme-corporate:hidden btn btn-circle btn-ghost"
 >
 	<SunIcon />
 </button>
 <button
 	data-set-theme="business"
 	data-act-class="ACTIVECLASS"
-	class="btn btn-ghost btn-circle theme-business:hidden"
+	class="theme-business:hidden btn btn-circle btn-ghost"
 >
 	<MoonIcon />
 </button>

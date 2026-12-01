@@ -1,10 +1,20 @@
 <script lang="ts">
 	import { MagnifyingGlassIcon, XIcon } from 'phosphor-svelte';
 	import { onMount } from 'svelte';
-	// TODO: figure out a way to use the types directly from pagefind. we're not using this vite-plugin anyway
-	import type { Pagefind } from 'vite-plugin-pagefind/types';
 
-	import { importWithoutVite } from '$lib/util';
+	import { importWithoutVite } from '#lib/util.ts';
+
+	type SearchResult = {
+		url: string;
+		excerpt: string;
+		meta: { title?: string };
+	};
+	type Pagefind = {
+		init(): Promise<void>;
+		debouncedSearch(
+			query: string
+		): Promise<{ results: { data(): Promise<SearchResult> }[] } | null>;
+	};
 
 	let pagefind: Pagefind;
 
@@ -16,12 +26,7 @@
 	async function fetchSearchResults(val: string) {
 		const search = await pagefind?.debouncedSearch(val);
 
-		if (search?.results?.length > 0) {
-			const results = search.results;
-			const data = await Promise.all(results.map(async (r) => await r.data()));
-			return data;
-		}
-		return [];
+		return Promise.all((search?.results ?? []).map((result) => result.data()));
 	}
 
 	let searchValue = $state('');
@@ -62,7 +67,7 @@
 				<input
 					type="text"
 					placeholder="Search..."
-					class="input-bordered input input-lg join-item grow"
+					class="input-bordered input join-item grow input-lg"
 					bind:value={searchValue}
 					bind:this={input}
 				/>

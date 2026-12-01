@@ -10,10 +10,10 @@
 
 	import { resolve } from '$app/paths';
 
-	import BrandIcon from '$lib/components/BrandIcon.svelte';
-	import FormattedDate from '$lib/components/FormattedDate.svelte';
-	import Head from '$lib/components/Head.svelte';
-	import PostCard from '$lib/components/PostCard.svelte';
+	import BrandIcon from '#lib/components/BrandIcon.svelte';
+	import FormattedDate from '#lib/components/FormattedDate.svelte';
+	import Head from '#lib/components/Head.svelte';
+	import PostCard from '#lib/components/PostCard.svelte';
 
 	import type { PageProps } from './$types';
 

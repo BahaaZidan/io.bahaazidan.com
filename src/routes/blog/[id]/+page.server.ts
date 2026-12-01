@@ -16,8 +16,8 @@ import {
 	getBlogPostsMetadata,
 	getMetadataFromMatter,
 	type Post,
-} from '$lib/content';
-import { rehypeGraphvizWasm } from '$lib/server/rehypeGraphvizWasm';
+} from '#lib/content.ts';
+import { rehypeGraphvizWasm } from '#lib/server/rehypeGraphvizWasm.ts';
 
 import type { PageServerLoad } from './$types';
 

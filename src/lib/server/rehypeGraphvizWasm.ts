@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import { Graphviz } from '@hpcc-js/wasm';
+import { Graphviz } from '@hpcc-js/wasm-graphviz';
 import type { Plugin } from 'unified';
 import { visit } from 'unist-util-visit';
 

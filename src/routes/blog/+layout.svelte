@@ -4,8 +4,8 @@
 
 	import { resolve } from '$app/paths';
 
-	import BrandIcon from '$lib/components/BrandIcon.svelte';
-	import Search from '$lib/components/Search.svelte';
+	import BrandIcon from '#lib/components/BrandIcon.svelte';
+	import Search from '#lib/components/Search.svelte';
 
 	let { children } = $props();
 </script>

@@ -1,4 +1,4 @@
-import { getBlogPostsMetadata } from '$lib/content';
+import { getBlogPostsMetadata } from '#lib/content.ts';
 
 import type { PageServerLoad } from './$types';
 

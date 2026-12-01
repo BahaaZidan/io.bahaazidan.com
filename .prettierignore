@@ -9,6 +9,7 @@ node_modules/**
 build/**
 
 src/lib/__generated__
+src/worker-configuration.d.ts
 
 # Miscellaneous
 /static/

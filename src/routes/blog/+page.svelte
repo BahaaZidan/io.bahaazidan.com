@@ -1,7 +1,7 @@
 <script lang="ts">
-	import Head from '$lib/components/Head.svelte';
-	import PostCard from '$lib/components/PostCard.svelte';
-	import { DEFAULT_DESCRIPTION, DEFAULT_TITLE } from '$lib/constants';
+	import Head from '#lib/components/Head.svelte';
+	import PostCard from '#lib/components/PostCard.svelte';
+	import { DEFAULT_DESCRIPTION, DEFAULT_TITLE } from '#lib/constants.ts';
 
 	import type { PageProps } from './$types';
 

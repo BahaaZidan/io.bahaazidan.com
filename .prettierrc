@@ -6,8 +6,8 @@
 	"htmlWhitespaceSensitivity": "ignore",
 	"plugins": [
 		"prettier-plugin-svelte",
-		"prettier-plugin-tailwindcss",
-		"@ianvs/prettier-plugin-sort-imports"
+		"@ianvs/prettier-plugin-sort-imports",
+		"prettier-plugin-tailwindcss"
 	],
 	"overrides": [
 		{
@@ -23,6 +23,15 @@
 			}
 		}
 	],
-	"importOrder": ["^@", "<THIRD_PARTY_MODULES>", "", "^\\$(?!lib/)", "", "^\\$lib/", "", "^[.]"],
+	"importOrder": [
+		"^@",
+		"<THIRD_PARTY_MODULES>",
+		"",
+		"^\\$(?!lib/)",
+		"",
+		"^(?:#lib|\\$lib)/",
+		"",
+		"^[.]"
+	],
 	"tailwindStylesheet": "./src/app.css"
 }

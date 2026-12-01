@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { BASE_URL } from '$lib/constants';
+	import { BASE_URL } from '#lib/constants.ts';
 
 	interface Props {
 		title: string;
@@ -10,9 +10,9 @@
 
 	let { title, description, pathname, imagePath }: Props = $props();
 
-	const canonicalURL = new URL(pathname, BASE_URL).toString();
+	const canonicalURL = $derived(new URL(pathname, BASE_URL).toString());
 	// TODO: consider a fallback image
-	const imageURL = imagePath && new URL(imagePath, BASE_URL).toString();
+	const imageURL = $derived(imagePath && new URL(imagePath, BASE_URL).toString());
 </script>
 
 <svelte:head>

@@ -1,7 +1,7 @@
 import { XMLBuilder } from 'fast-xml-parser';
 
-import { BASE_URL, DEFAULT_DESCRIPTION, DEFAULT_TITLE } from '$lib/constants';
-import { getBlogPostsMetadata } from '$lib/content';
+import { BASE_URL, DEFAULT_DESCRIPTION, DEFAULT_TITLE } from '#lib/constants.ts';
+import { getBlogPostsMetadata } from '#lib/content.ts';
 
 import type { RequestHandler } from './$types';
 

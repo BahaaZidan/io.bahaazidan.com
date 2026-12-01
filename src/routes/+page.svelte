@@ -4,9 +4,9 @@
 
 	import { resolve } from '$app/paths';
 
-	import BrandIcon from '$lib/components/BrandIcon.svelte';
-	import Head from '$lib/components/Head.svelte';
-	import { DEFAULT_DESCRIPTION, DEFAULT_TITLE } from '$lib/constants';
+	import BrandIcon from '#lib/components/BrandIcon.svelte';
+	import Head from '#lib/components/Head.svelte';
+	import { DEFAULT_DESCRIPTION, DEFAULT_TITLE } from '#lib/constants.ts';
 </script>
 
 <Head
