@@ -27,8 +27,8 @@
 <div class="flex flex-col">
   <h1 class="text-xl font-bold">Bahaa Zidan's Blog</h1>
   <div class="flex gap-3">
-    <a class="hover:underline" href="mailto:io@bahaazidan.com">Email</a>
-    <a class="hover:underline" href="/rss.xml">RSS</a>
+    <a class="hover:underline" href="mailto:io@bahaazidan.com">email</a>
+    <a class="hover:underline" href="/rss.xml">rss</a>
   </div>
   <ul class="mt-4">
     {#each data.articles as article (article.slug)}

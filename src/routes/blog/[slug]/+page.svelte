@@ -42,7 +42,7 @@
         Written by <a href="mailto:io@bahaazidan.com">io@bahaazidan.com</a>
       </div>
       -
-      <a href="/">Home</a>
+      <a class="hover:underline" href="/rss.xml">rss</a>
     </footer>
   </div>
 </article>
