@@ -1,41 +1,37 @@
-import { XMLBuilder } from 'fast-xml-parser';
+import { resolve } from "$app/paths";
+import { XMLBuilder } from "fast-xml-parser";
 
-import { BASE_URL } from '#lib/constants.ts';
-import { getBlogPostsMetadata } from '#lib/content.ts';
+import { BASE_URL } from "#lib/constants.ts";
+import { articles } from "#lib/content/blog/articles.ts";
 
-import type { RequestHandler } from './$types';
+import type { RequestHandler } from "./$types";
 
 export const prerender = true;
 
-export const GET: RequestHandler = async () => {
-	const posts = getBlogPostsMetadata();
-	const sitemapObject = {
-		urlset: {
-			'@_xmlns': 'http://www.sitemaps.org/schemas/sitemap/0.9',
-			'@_xmlns:xhtml': 'https://www.w3.org/1999/xhtml',
-			'@_xmlns:mobile': 'https://www.google.com/schemas/sitemap-mobile/1.0',
-			'@_xmlns:news': 'https://www.google.com/schemas/sitemap-news/0.9',
-			'@_xmlns:image': 'https://www.google.com/schemas/sitemap-image/1.1',
-			'@_xmlns:video': 'https://www.google.com/schemas/sitemap-video/1.1',
-			url: [{ loc: BASE_URL, lastmod: new Date().toISOString().split('T')[0] }].concat(
-				posts.map((post) => ({
-					loc: post.canonicalURL,
-					lastmod: (post.lastMod || post.pubDate).toISOString().split('T')[0],
-				}))
-			),
-		},
-	};
+export const GET: RequestHandler = () => {
+  const sitemapObject = {
+    urlset: {
+      "@_xmlns": "http://www.sitemaps.org/schemas/sitemap/0.9",
+      url: [
+        { loc: BASE_URL },
+        ...articles.map((post) => ({
+          loc: new URL(resolve("/blog/[slug]", { slug: post.slug }), BASE_URL).href,
+          lastmod: (post.lastMod ?? post.pubDate).toISOString().slice(0, 10),
+        })),
+      ],
+    },
+  };
 
-	const builder = new XMLBuilder({
-		ignoreAttributes: false,
-		format: true,
-	});
+  const builder = new XMLBuilder({
+    ignoreAttributes: false,
+    format: true,
+  });
 
-	const sitemapXml = builder.build(sitemapObject);
+  const sitemapXml = builder.build(sitemapObject);
 
-	return new Response(sitemapXml, {
-		headers: {
-			'Content-Type': 'application/xml',
-		},
-	});
+  return new Response(sitemapXml, {
+    headers: {
+      "Content-Type": "application/xml; charset=utf-8",
+    },
+  });
 };

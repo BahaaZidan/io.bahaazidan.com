@@ -1,11 +1,17 @@
 <script lang="ts">
-	import '../app.css';
+  import "./layout.css";
 
-	import { IconContext } from 'phosphor-svelte';
+  import favicon from "#lib/assets/favicon.svg";
 
-	let { children } = $props();
+  import type { LayoutProps } from "./$types";
+
+  let { children }: LayoutProps = $props();
 </script>
 
-<IconContext values={{ size: 24 }}>
-	{@render children()}
-</IconContext>
+<svelte:head>
+  <link rel="icon" href={favicon} />
+</svelte:head>
+
+<div class="flex justify-center font-mono">
+  {@render children()}
+</div>

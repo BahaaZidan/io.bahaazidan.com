@@ -1,16 +1,8 @@
 {
-	"extends": "$app/tsconfig",
-	"include": ["src", "scripts", "test", "tests", "*"],
-	"compilerOptions": {
-		"allowJs": true,
-		"checkJs": true,
-		"esModuleInterop": true,
-		"forceConsistentCasingInFileNames": true,
-		"resolveJsonModule": true,
-		"skipLibCheck": true,
-		"sourceMap": true,
-		"strict": true,
-		"moduleResolution": "bundler",
-		"types": ["$app/types", "node", "./src/worker-configuration.d.ts"]
-	}
+  "extends": "$app/tsconfig",
+  "compilerOptions": {
+    "strict": true,
+    "types": ["$app/types", "./worker-configuration.d.ts"]
+  },
+  "include": ["src", "vite.config.ts"]
 }
