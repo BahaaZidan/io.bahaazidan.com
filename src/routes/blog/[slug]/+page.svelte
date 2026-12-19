@@ -37,11 +37,11 @@
       </time>
     </div>
     <data.Content />
-    <footer class="flex gap-3">
+    <footer class="flex gap-3 flex-col md:flex-row">
       <div>
         Written by <a href="mailto:io@bahaazidan.com">io@bahaazidan.com</a>
       </div>
-      -
+      <div class="hidden md:block">-</div>
       <a class="hover:underline" href="/rss.xml">rss</a>
     </footer>
   </div>
