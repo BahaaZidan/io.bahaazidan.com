@@ -24,8 +24,8 @@
   <meta name="twitter:card" content="summary" />
 </svelte:head>
 
-<article>
-  <div class="prose">
+<article class="w-full max-w-full p-2">
+  <div class="prose m-auto">
     <h1>{data.metadata.title}</h1>
     <div>
       Published on <time class="font-semibold" datetime={data.metadata.pubDate.toString()}>
