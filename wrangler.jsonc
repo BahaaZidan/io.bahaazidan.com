@@ -17,7 +17,7 @@
 	},
 	"routes": [
 		{
-			"pattern": "io.bahaazidan.com",
+			"pattern": "bahaazidan.com",
 			"custom_domain": true
 		}
 	]
