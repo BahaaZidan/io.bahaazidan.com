@@ -27,4 +27,4 @@ Worried about DDoS ?, you can [easily](https://coolify.io/docs/knowledge-base/cl
 
 ## Footnotes
 
-This article is part 2 of a series that started with [Complex Defaults](https://io.bahaazidan.com/blog/complex-defaults). I'm yet to give this series a name. But if there's one thing I'd want you to take away from it, it's that software engineering can be much simpler and you can become a lot more capable and valuable software engineer if you allow yourself to question all the trends. Just because something is new doesn't mean it's good. Just because your favorite tech influencer is enamoured by it doesn't mean it's good. Break free.
+This article is part 2 of a series that started with [Complex Defaults](/blog/complex-defaults). I'm yet to give this series a name. But if there's one thing I'd want you to take away from it, it's that software engineering can be much simpler and you can become a lot more capable and valuable software engineer if you allow yourself to question all the trends. Just because something is new doesn't mean it's good. Just because your favorite tech influencer is enamoured by it doesn't mean it's good. Break free.

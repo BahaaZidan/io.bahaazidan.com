@@ -2,4 +2,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://io.bahaazidan.com/sitemap.xml
+Sitemap: https://bahaazidan.com/sitemap.xml
